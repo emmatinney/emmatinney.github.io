@@ -1,7 +1,7 @@
-/* Clean, modern academic refresh. Palette is colorblind-safe (blue + orange accent). */
+/* Clean, modern academic refresh. Palette is colorblind-safe (navy + light blue). */
 :root {
   --accent: #1F5FA8;
-  --highlight: #D55E00;
+  --highlight: #6FA8DC;
   --ink: #1B2A41;
   --muted: #4A5360;
   --line: #D9DEE5;
@@ -36,7 +36,7 @@ p { margin-bottom: 1.1rem; }
 
 a { text-underline-offset: 2px; }
 a:focus-visible, .nav-link:focus-visible {
-  outline: 3px solid var(--highlight);
+  outline: 3px solid var(--accent);
   outline-offset: 2px;
 }
 
@@ -140,3 +140,18 @@ footer { border-top: 1px solid var(--line); padding: 2rem 0; }
   border-radius: 50%;
 }
 .navbar-custom .navbar-brand { margin-left: 3.5rem; }
+
+/* Color: navy navbar/footer on a soft blue-tinted page (white text on navy is ~11:1 contrast) */
+:root { --surface: #E4ECF5; --navy: #1B3A5C; --on-navy-hover: #A9CCF0; }
+.navbar-custom { border-bottom: 3px solid var(--highlight); box-shadow: 0 2px 6px rgba(27, 58, 92, .25); }
+.navbar-custom .navbar-brand,
+.navbar-custom .navbar-nav .nav-link { color: #fff; }
+.navbar-custom .navbar-nav .nav-link:hover,
+.navbar-custom .navbar-brand:hover { color: var(--on-navy-hover); }
+.navbar-custom .navbar-toggler { color: #fff; border-color: rgba(255, 255, 255, .5); }
+.navbar-custom .avatar-container .avatar-img-border { box-shadow: 0 0 0 2px #fff; }
+.navbar-custom .nav-item.dropdown .dropdown-menu { background: #fff; }
+.intro-header { background: linear-gradient(180deg, #E4ECF5 0%, #F1F5FA 100%); border-bottom: 1px solid var(--line); }
+.container[role=main] { background: transparent; }
+footer { border-top: 3px solid var(--highlight); }
+footer .list-inline-item a, footer .copyright { color: inherit; }
