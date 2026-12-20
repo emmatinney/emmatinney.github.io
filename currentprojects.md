@@ -1,4 +1,4 @@
-# Current Projects
+# Current Funded Projects
 
 ### Cardiovascular Health and Brain Health After Traumatic Brain Injury   
 NIH T32 Fellowship Recovery and Restoration of CNS Health and Function  
