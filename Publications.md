@@ -5,7 +5,7 @@
 *Indicates student trainee
 ## 2026
 **Emma M Tinney**, Khoshna Ande\*, Goretti Espana-Irla, Mark Nwakamma, Timothy P Morris. 
-[The Bidirectional Relationship Between Lifestyle Behaviors in the 24-Hour Activity Cycle and Outcomes in TBI: A Narrative Review]() _Brain Injury_ 
+[The Bidirectional Relationship Between Lifestyle Behaviors in the 24-Hour Activity Cycle and Outcomes in TBI: A Narrative Review](https://doi.org/10.1080/02699052.2026.2785398) _Brain Injury_ 
 
 **Emma M Tinney**, Mark C Nwakamma, Goretti Espana-Irla, Lauren Kong\*, Colette Chen\*, Jeremy Hwang\*, Amanda O'Brien\*, Madeleine Perko\*, Ryan Luke Sodemann\*, Jacqueline Caefer, Julia Manczurowsky, Charles H Hillman, Alexandra Stillman, Timothy P Morris
 [Aerobic exercise improves executive function after traumatic brain injury via changes to the functional connectivity of the anterior cingulate cortex](https://www.medrxiv.org/content/10.64898/2026.02.27.26347275v1) _European Journal of Neuroscience_
