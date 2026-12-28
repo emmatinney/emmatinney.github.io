@@ -8,7 +8,7 @@
 [The Bidirectional Relationship Between Lifestyle Behaviors in the 24-Hour Activity Cycle and Outcomes in TBI: A Narrative Review](https://doi.org/10.1080/02699052.2026.2785398) _Brain Injury_ 
 
 **Emma M Tinney**, Mark C Nwakamma, Goretti Espana-Irla, Lauren Kong\*, Colette Chen\*, Jeremy Hwang\*, Amanda O'Brien\*, Madeleine Perko\*, Ryan Luke Sodemann\*, Jacqueline Caefer, Julia Manczurowsky, Charles H Hillman, Alexandra Stillman, Timothy P Morris
-[Aerobic exercise improves executive function after traumatic brain injury via changes to the functional connectivity of the anterior cingulate cortex](https://www.medrxiv.org/content/10.64898/2026.02.27.26347275v1) _European Journal of Neuroscience_
+[Aerobic exercise improves executive function after traumatic brain injury via changes to the functional connectivity of the anterior cingulate cortex](https://onlinelibrary.wiley.com/doi/10.1111/ejn.70792) _European Journal of Neuroscience_
 
 **Emma M Tinney**, Mark C Nwakamma, Goretti Espana-Irla, Lauren Kong\*, Colette Chen\*, Jeremy Hwang\*, Amanda O'Brien\*, Madeleine Perko\*, Ryan Luke Sodemann\*, Jacqueline Caefer, Julia Manczurowsky, Charles H Hillman, Alexandra Stillman, Timothy P Morris
 [The Feasibility and Efficacy of a Virtual, Symptom-Guided Aerobic Exercise Intervention to Improve Cognition in Mild Traumatic Brain Injury: A Single-Blind Pilot Randomized Control Trial With an Active Comparator Group](https://journals.lww.com/headtraumarehab/fulltext/9900/the_feasibility_and_efficacy_of_a_virtual,.377.aspx) _Journal of Head Trauma Rehabilitation_
